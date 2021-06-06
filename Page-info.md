@@ -1,5 +1,3 @@
-Welcome to the office_landing wiki!
-
 Acerca de: Somos un estudio jurídico enfocado principalmente en resolver las problemáticas de los trabajadores, considerando que sus derechos deben prevalecer en una sociedad que los vulnera cada vez más.  También dedicamos nuestro trabajo a asuntos civiles como Sucesiones, Divorcios y Accidentes, comprendiendo que las necesidades del Trabajador alcanzan distintos aspectos en la vida diaria, abordando nuestra labor con ética profesional, responsabilidad, agilidad en la tramitación de reclamos, compromiso y sin dejar de lado el aspecto humano en el trato con el cliente. 
 
 SUCESIONES:
